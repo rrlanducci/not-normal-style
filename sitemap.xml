@@ -1,9 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://notnormalstyle.com/</loc></url>
-  <url><loc>https://notnormalstyle.com/about.html</loc></url>
-  <url><loc>https://notnormalstyle.com/services.html</loc></url>
-  <url><loc>https://notnormalstyle.com/consultation.html</loc></url>
-  <url><loc>https://notnormalstyle.com/style-quiz.html</loc></url>
-  <url><loc>https://notnormalstyle.com/privacy.html</loc></url>
+
+  <url>
+    <loc>https://notnormalstyle.com/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+
+  <url>
+    <loc>https://notnormalstyle.com/about.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+
+  <url>
+    <loc>https://notnormalstyle.com/services.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+
+  <url>
+    <loc>https://notnormalstyle.com/consultation.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+
+  <url>
+    <loc>https://notnormalstyle.com/style-quiz.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+
+  <url>
+    <loc>https://notnormalstyle.com/privacy.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+
 </urlset>
