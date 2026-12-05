@@ -13,3 +13,6 @@ repair-backup-*/
 backup_*/
 
 .DS_Store
+
+pt/_backup/
+pt/_backup_before_translation/
