@@ -1,0 +1,211 @@
+pt/servicos.html:9:<meta content="Explore personal style, colour, wardrobe, shopping, occasion and professional image consulting services by Camila Rades." name="description"/>
+pt/servicos.html:15:<meta content="Explore personal style, colour, wardrobe, shopping, occasion and professional image consulting services by Camila Rades." property="og:description"/>
+pt/servicos.html:24:<meta content="Explore personal style, colour, wardrobe, shopping, occasion and professional image consulting services by Camila Rades." name="twitter:description"/>
+pt/servicos.html:53:<a href="services.html#discover">Descubra Seu Estilo</a>
+pt/servicos.html:55:<a href="services.html#shopping">Compras e Experiências Especiais</a>
+pt/servicos.html:57:<a href="services.html#corporate">Imagem Corporativa e Profissional</a>
+pt/servicos.html:86:<button data-service="Personal Shopping" type="button">Comprar de forma mais intencional</button>
+pt/servicos.html:91:<button data-service="consultation" type="button">Ainda não sei por onde começar</button>
+pt/servicos.html:119:</section><section aria-labelledby="group-2" class="service-group" id="discover">
+pt/servicos.html:143:</section><section aria-labelledby="group-4" class="service-group" id="shopping">
+pt/servicos.html:146:<summary><span>08</span><strong>Personal Shopping</strong><span aria-hidden="true" class="service-toggle">+</span></summary>
+pt/servicos.html:162:<div class="service-content"><p class="service-lead">Construa uma imagem de casamento coerente, pessoal e verdadeiramente sua, da silhueta e das cores aos acessórios e detalhes finais.</p><h4>Inclui</h4><ul><li>Consultoria de estilo para noivas</li><li>Análise de estilo pessoal e imagem</li><li>Orientação sobre silhueta do vestido de noiva</li><li>Recomendações de cores e acessórios</li><li>Styling para a cerimônia e celebração</li><li>Lookbook para noivas com referências selecionadas</li></ul><p class="service-note">O suporte adicional pode incluir styling para o fim de semana do casamento, planejamento da lua de mel e personal shopping.</p></div>
+pt/servicos.html:167:</section><section aria-labelledby="group-6" class="service-group" id="corporate">
+pt/servicos.html:168:<header class="service-group-heading"><h3 id="group-6"><span>Corporate &amp;</span><span>Imagem Profissional</span></h3></header>
+pt/servicos.html:182:<p class="section-copy services-contact-copy"><span class="services-contact-sentence">Tell Camila Rades what you would like to discover, change or prepare for.</span><span class="services-contact-sentence">Sua solicitação será analisada pessoalmente com a recomendação do melhor ponto de partida.</span></p>
+pt/_backup/servicos.html:9:<meta content="Explore personal style, colour, wardrobe, shopping, occasion and professional image consulting services by Camila Rades." name="description"/>
+pt/_backup/servicos.html:15:<meta content="Explore personal style, colour, wardrobe, shopping, occasion and professional image consulting services by Camila Rades." property="og:description"/>
+pt/_backup/servicos.html:24:<meta content="Explore personal style, colour, wardrobe, shopping, occasion and professional image consulting services by Camila Rades." name="twitter:description"/>
+pt/_backup/servicos.html:53:<a href="services.html#discover">Descubra Seu Estilo</a>
+pt/_backup/servicos.html:55:<a href="services.html#shopping">Compras e Experiências Especiais</a>
+pt/_backup/servicos.html:57:<a href="services.html#corporate">Imagem Corporativa e Profissional</a>
+pt/_backup/servicos.html:86:<button data-service="Personal Shopping" type="button">Comprar de forma mais intencional</button>
+pt/_backup/servicos.html:91:<button data-service="consultation" type="button">Ainda não sei por onde começar</button>
+pt/_backup/servicos.html:119:</section><section aria-labelledby="group-2" class="service-group" id="discover">
+pt/_backup/servicos.html:143:</section><section aria-labelledby="group-4" class="service-group" id="shopping">
+pt/_backup/servicos.html:146:<summary><span>08</span><strong>Personal Shopping</strong><span aria-hidden="true" class="service-toggle">+</span></summary>
+pt/_backup/servicos.html:162:<div class="service-content"><p class="service-lead">Construa uma imagem de casamento coerente, pessoal e verdadeiramente sua, da silhueta e das cores aos acessórios e detalhes finais.</p><h4>Inclui</h4><ul><li>Consultoria de estilo para noivas</li><li>Análise de estilo pessoal e imagem</li><li>Orientação sobre silhueta do vestido de noiva</li><li>Recomendações de cores e acessórios</li><li>Styling para a cerimônia e celebração</li><li>Lookbook para noivas com referências selecionadas</li></ul><p class="service-note">O suporte adicional pode incluir styling para o fim de semana do casamento, planejamento da lua de mel e personal shopping.</p></div>
+pt/_backup/servicos.html:167:</section><section aria-labelledby="group-6" class="service-group" id="corporate">
+pt/_backup/servicos.html:168:<header class="service-group-heading"><h3 id="group-6"><span>Corporate &amp;</span><span>Imagem Profissional</span></h3></header>
+pt/_backup/servicos.html:182:<p class="section-copy services-contact-copy"><span class="services-contact-sentence">Tell Camila Rades what you would like to discover, change or prepare for.</span><span class="services-contact-sentence">Sua solicitação será analisada pessoalmente com a recomendação do melhor ponto de partida.</span></p>
+pt/_backup/index.html:91:<a href="services.html#discover">Descubra Seu Estilo</a>
+pt/_backup/index.html:93:<a href="services.html#shopping">Compras & Experiências Especiais</a>
+pt/_backup/index.html:95:<a href="services.html#corporate">Imagem Corporativa & Profissional</a>
+pt/_backup/index.html:178:<a href="servicos.html#discover"><h3>Descubra Seu Estilo</h3></a>
+pt/_backup/index.html:180:<a href="servicos.html#shopping"><h3>Shopping &amp;<span aria-hidden="true" class="service-card-break"></span> Experiências Especiais</h3></a>
+pt/_backup/index.html:182:<a href="servicos.html#corporate"><h3>Imagem Corporativa &amp;<span aria-hidden="true" class="service-card-break"></span> Profissional</h3></a>
+pt/_backup/quiz-de-estilo.html:8:<meta content="Discover your leading personal style direction, secondary influence and a recommended next step with the Not Normal Style quiz." name="description"/>
+pt/_backup/quiz-de-estilo.html:13:<meta content="Style Discovery Quiz | Not Normal Style" property="og:title"/>
+pt/_backup/quiz-de-estilo.html:14:<meta content="Discover your leading personal style direction, secondary influence and a recommended next step with the Not Normal Style quiz." property="og:description"/>
+pt/_backup/quiz-de-estilo.html:22:<meta content="Style Discovery Quiz | Not Normal Style" name="twitter:title"/>
+pt/_backup/quiz-de-estilo.html:23:<meta content="Discover your leading personal style direction, secondary influence and a recommended next step with the Not Normal Style quiz." name="twitter:description"/>
+pt/_backup/quiz-de-estilo.html:36:<nav aria-label="Main navigation" id="main-navigation"><a href="sobre.html">Sobre</a><div class="nav-submenu"><div class="nav-submenu-topline"><a href="servicos.html">Serviços</a><button aria-controls="services-submenu" aria-expanded="false" aria-label="Show service categories" class="submenu-button" type="button">+</button></div><div class="submenu" id="services-submenu"><a href="services.html#signature">A Experiência Signature</a><a href="services.html#discover">Descubra Seu Estilo</a><a href="services.html#wardrobe">Seu Guarda-Roupa, Reinventado</a><a href="services.html#shopping">Compras e Experiências Especiais</a><a href="services.html#occasions">Ocasiões Especiais</a><a href="services.html#corporate">Imagem Corporativa e Profissional</a></div></div><a href="quiz-de-estilo.html">Descubra seu estilo</a>
+pt/_backup/quiz-de-estilo.html:42:<section aria-labelledby="result-title" class="quiz-result" hidden="" id="quiz-result" tabindex="-1"><p class="eyebrow">Sua Descoberta de Estilo</p><p class="result-kicker">Sua direção principal</p><h2 id="result-title"></h2><p class="result-summary" id="result-summary"></p><div class="result-grid"><article><p class="result-label">Influência secundária</p><h2 id="secondary-title"></h2><p id="secondary-summary"></p></article><article><p class="result-label">Suas características marcantes</p><ul id="result-qualities"></ul></article></div><div class="result-guidance"><h2>Como explorar essa direção</h2><p id="result-guidance"></p></div><div class="result-service"><p class="result-label">Próximo passo recomendado</p><h2 id="service-title"></h2><p id="service-summary"></p><a class="button button-dark" href="consulta.html" id="consultation-link">Continuar para consulta</a></div><p class="result-disclaimer">Esta descoberta é apenas uma introdução, não uma definição fixa do seu estilo pessoal. Seu estilo de vida, preferências, proporções, coloração e objetivos contribuem para uma direção muito mais completa.</p><button class="text-button" id="restart-quiz" type="button">Recomeçar</button></section>
+pt/_backup/privacidade.html:9:<meta content="Learn how Not Normal Style collects, uses and protects the information submitted through consultation enquiries." name="description"/>
+pt/_backup/privacidade.html:11:<link href="https://notnormalstyle.com/privacy.html" rel="canonical"/>
+pt/_backup/privacidade.html:14:<meta content="Privacy Policy | Not Normal Style" property="og:title"/>
+pt/_backup/privacidade.html:15:<meta content="Learn how Not Normal Style collects, uses and protects the information submitted through consultation enquiries." property="og:description"/>
+pt/_backup/privacidade.html:21:<meta content="https://notnormalstyle.com/privacy.html" property="og:url"/>
+pt/_backup/privacidade.html:23:<meta content="Privacy Policy | Not Normal Style" name="twitter:title"/>
+pt/_backup/privacidade.html:24:<meta content="Learn how Not Normal Style collects, uses and protects the information submitted through consultation enquiries." name="twitter:description"/>
+pt/_backup/privacidade.html:36:<body class="privacy-page">
+pt/_backup/privacidade.html:52:<a href="services.html#discover">Descubra Seu Estilo</a>
+pt/_backup/privacidade.html:54:<a href="services.html#shopping">Compras e Experiências Especiais</a>
+pt/_backup/privacidade.html:56:<a href="services.html#corporate">Imagem Corporativa e Profissional</a>
+pt/_backup/privacidade.html:74:      arrange a consultation.
+pt/_backup/privacidade.html:97:      services and provide consultation-related communication.
+pt/_backup/consulta.html:11:<link href="https://notnormalstyle.com/consultation.html" rel="canonical"/>
+pt/_backup/consulta.html:14:<meta content="Request a Personal Image Consultation | Not Normal Style" property="og:title"/>
+pt/_backup/consulta.html:21:<meta content="https://notnormalstyle.com/consultation.html" property="og:url"/>
+pt/_backup/consulta.html:23:<meta content="Request a Personal Image Consultation | Not Normal Style" name="twitter:title"/>
+pt/_backup/consulta.html:28:<link href="../css/consultation-faq.css" rel="stylesheet"/>
+pt/_backup/consulta.html:37:<body class="consultation-page">
+pt/_backup/consulta.html:53:<a href="services.html#discover">Descubra Seu Estilo</a>
+pt/_backup/consulta.html:55:<a href="services.html#shopping">Compras e Experiências Especiais</a>
+pt/_backup/consulta.html:57:<a href="services.html#corporate">Imagem Corporativa e Profissional</a>
+pt/_backup/consulta.html:65:<section class="consultation-hero">
+pt/_backup/consulta.html:67:<h1 class="consultation-mobile-title">Comece com uma conversa.</h1>
+pt/_backup/consulta.html:71:<article><span>01</span><h2>Compartilhar</h2><p>Tell Camila Rades what brings you to Not Normal Style.</p></article>
+pt/_backup/consulta.html:75:<section class="consultation-form-section">
+pt/_backup/consulta.html:78:<h2 class="consultation-needs-title">Conte para nós o que você precisa.</h2>
+pt/_backup/consulta.html:86:<form action="https://formspree.io/f/mppdwrvz" class="consultation-form" id="consultation-form" method="POST" novalidate="">
+pt/_backup/consulta.html:87:<input name="_subject" type="hidden" value="New Consultation Request - Not Normal Style"/>
+pt/_backup/consulta.html:147:<div class="privacy-summary">
+pt/_backup/consulta.html:151:    to your enquiry and, where relevant, arrange a consultation.
+pt/_backup/consulta.html:159:<input id="privacy-acknowledgement" name="privacy-acknowledgement" required="" type="checkbox"/>
+pt/_backup/consulta.html:162:<p class="field-error" id="privacy-acknowledgement-error"></p>
+pt/_backup/consulta.html:168:<!-- Consultation FAQ -->
+pt/_backup/consulta.html:169:<section aria-labelledby="consultation-faq-title" class="consultation-faq">
+pt/_backup/consulta.html:170:<div class="consultation-faq__intro">
+pt/_backup/consulta.html:172:<h2 id="consultation-faq-title">Algumas perguntas práticas.</h2>
+pt/_backup/consulta.html:175:<div class="consultation-faq__items">
+pt/_backup/consulta.html:177:<summary><span>Preciso saber qual serviço eu preciso?</span><span aria-hidden="true" class="consultation-faq__icon">+</span></summary>
+pt/_backup/consulta.html:181:<summary><span>O que acontece depois que eu enviar o formulário?</span><span aria-hidden="true" class="consultation-faq__icon">+</span></summary>
+pt/_backup/consulta.html:185:<summary><span>Quando receberei uma resposta?</span><span aria-hidden="true" class="consultation-faq__icon">+</span></summary>
+pt/_backup/consulta.html:189:<summary><span>Quais idiomas estão disponíveis?</span><span aria-hidden="true" class="consultation-faq__icon">+</span></summary>
+pt/_backup/consulta.html:193:<summary><span>Os serviços estão disponíveis online?</span><span aria-hidden="true" class="consultation-faq__icon">+</span></summary>
+pt/_backup/consulta.html:197:<summary><span>O que devo incluir na minha solicitação?</span><span aria-hidden="true" class="consultation-faq__icon">+</span></summary>
+pt/_backup/consulta.html:201:<summary><span>O que devo evitar compartilhar?</span><span aria-hidden="true" class="consultation-faq__icon">+</span></summary>
+pt/_backup/consulta.html:205:<summary><span>Como as informações da minha solicitação são utilizadas?</span><span aria-hidden="true" class="consultation-faq__icon">+</span></summary>
+pt/_backup/consulta.html:208:<!-- Consultation reassurance FAQ -->
+pt/_backup/consulta.html:228:<div aria-hidden="true" aria-labelledby="success-modal-title" aria-modal="true" class="success-modal" id="consultation-success-modal" role="dialog">
+pt/_backup/sobre.html:9:<meta content="Discover Camila Rades' approach to personal image consulting, personal style, wardrobe, colour and individual expression." name="description"/>
+pt/_backup/sobre.html:11:<link href="https://notnormalstyle.com/about.html" rel="canonical"/>
+pt/_backup/sobre.html:14:<meta content="About Camila Rades | Not Normal Style" property="og:title"/>
+pt/_backup/sobre.html:15:<meta content="Discover Camila Rades' approach to personal image consulting, personal style, wardrobe, colour and individual expression." property="og:description"/>
+pt/_backup/sobre.html:21:<meta content="https://notnormalstyle.com/about.html" property="og:url"/>
+pt/_backup/sobre.html:23:<meta content="About Camila Rades | Not Normal Style" name="twitter:title"/>
+pt/_backup/sobre.html:24:<meta content="Discover Camila Rades' approach to personal image consulting, personal style, wardrobe, colour and individual expression." name="twitter:description"/>
+pt/_backup/sobre.html:34:  "url": "https://notnormalstyle.com/about.html",
+pt/_backup/sobre.html:56:<body class="about-page">
+pt/_backup/sobre.html:72:<a href="services.html#discover">Descubra Seu Estilo</a>
+pt/_backup/sobre.html:74:<a href="services.html#shopping">Compras e Experiências Especiais</a>
+pt/_backup/sobre.html:76:<a href="services.html#corporate">Imagem Corporativa e Profissional</a>
+pt/_backup/sobre.html:85:<section class="about-hero about-meet" id="meet-camila">
+pt/_backup/sobre.html:88:<p class="about-kicker">Fundadora da Not Normal Style · Consultora de Imagem Pessoal</p>
+pt/_backup/sobre.html:89:<h1 class="about-identity-title"><span>O estilo começa</span><span>com identidade.</span></h1>
+pt/_backup/sobre.html:90:<blockquote class="about-quote"><p>“Acredito que quando você se sente bem com o que veste, sente-se mais confiante sobre quem é.”</p><cite>Camila Rades</cite></blockquote>
+pt/_backup/sobre.html:92:<div class="about-portrait"><picture class="optimised-hero-picture">
+pt/_backup/sobre.html:97:<section class="about-chapter" id="where-it-began">
+pt/_backup/sobre.html:101:<h2 class="about-story-title"><span>A história por trás da</span><span>Not Normal Style.</span></h2>
+pt/_backup/sobre.html:109:<section class="about-chapter chapter-dark" id="experience">
+pt/_backup/sobre.html:113:<h2 class="about-experience-title"><span>Experiência construída</span><span>por mais de duas</span><span>décadas de experiência na moda.</span></h2>
+pt/_backup/sobre.html:121:<section class="about-chapter" id="why-not-normal">
+pt/_backup/sobre.html:125:<h2 class="about-fit-title"><span>Não foi feito</span><span>para se encaixar.</span></h2>
+pt/_backup/sobre.html:134:<section class="about-chapter chapter-dark" id="philosophy">
+pt/_backup/sobre.html:138:<h2 class="about-philosophy-title"><span>Seu estilo.</span><span>Suas regras.</span></h2>
+pt/_backup/sobre.html:146:<section class="about-closing about-closing-centred">
+pt/_backup/sobre.html:148:<h2 class="about-closing-title"><span class="closing-line"><span class="closing-phrase">Não foi feito</span><span class="closing-phrase">para se encaixar.</span></span><span class="closing-line"><span class="closing-phrase">Feito para</span><span class="closing-phrase">se destacar.</span></span></h2>
+pt/_backup/sobre.html:149:<p class="about-closing-copy">Descubra uma imagem pessoal que pareça autêntica, confiante e verdadeiramente sua.</p>
+pt/_backup/sobre.html:152:<div class="about-closing-actions">
+pt/index.html:91:<a href="services.html#discover">Descubra Seu Estilo</a>
+pt/index.html:93:<a href="services.html#shopping">Compras e Experiências Especiais</a>
+pt/index.html:95:<a href="services.html#corporate">Imagem Corporativa e Profissional</a>
+pt/index.html:164:<p class="section-copy"><span>Tell Camila Rades what you would like to discover, change or prepare for.</span><span>Sua solicitação será analisada pessoalmente, com uma recomendação do próximo passo mais adequado.</span></p>
+pt/index.html:178:<a href="services.html#discover"><h3>Descubra Seu Estilo</h3></a>
+pt/index.html:180:<a href="services.html#shopping"><h3>Shopping &amp;<span aria-hidden="true" class="service-card-break"></span> Experiências Especiais</h3></a>
+pt/index.html:182:<a href="services.html#corporate"><h3>Imagem Corporativa e Profissional</h3></a>
+pt/quiz-de-estilo.html:8:<meta content="Discover your leading personal style direction, secondary influence and a recommended next step with the Not Normal Style quiz." name="description"/>
+pt/quiz-de-estilo.html:13:<meta content="Style Discovery Quiz | Not Normal Style" property="og:title"/>
+pt/quiz-de-estilo.html:14:<meta content="Discover your leading personal style direction, secondary influence and a recommended next step with the Not Normal Style quiz." property="og:description"/>
+pt/quiz-de-estilo.html:22:<meta content="Style Discovery Quiz | Not Normal Style" name="twitter:title"/>
+pt/quiz-de-estilo.html:23:<meta content="Discover your leading personal style direction, secondary influence and a recommended next step with the Not Normal Style quiz." name="twitter:description"/>
+pt/quiz-de-estilo.html:36:<nav aria-label="Main navigation" id="main-navigation"><a href="sobre.html">Sobre</a><div class="nav-submenu"><div class="nav-submenu-topline"><a href="servicos.html">Serviços</a><button aria-controls="services-submenu" aria-expanded="false" aria-label="Show service categories" class="submenu-button" type="button">+</button></div><div class="submenu" id="services-submenu"><a href="services.html#signature">A Experiência Signature</a><a href="services.html#discover">Descubra Seu Estilo</a><a href="services.html#wardrobe">Seu Guarda-Roupa, Reinventado</a><a href="services.html#shopping">Compras e Experiências Especiais</a><a href="services.html#occasions">Ocasiões Especiais</a><a href="services.html#corporate">Imagem Corporativa e Profissional</a></div></div><a href="quiz-de-estilo.html">Descubra seu estilo</a>
+pt/quiz-de-estilo.html:42:<section aria-labelledby="result-title" class="quiz-result" hidden="" id="quiz-result" tabindex="-1"><p class="eyebrow">Sua Descoberta de Estilo</p><p class="result-kicker">Sua direção principal</p><h2 id="result-title"></h2><p class="result-summary" id="result-summary"></p><div class="result-grid"><article><p class="result-label">Influência secundária</p><h2 id="secondary-title"></h2><p id="secondary-summary"></p></article><article><p class="result-label">Suas características marcantes</p><ul id="result-qualities"></ul></article></div><div class="result-guidance"><h2>Como explorar essa direção</h2><p id="result-guidance"></p></div><div class="result-service"><p class="result-label">Próximo passo recomendado</p><h2 id="service-title"></h2><p id="service-summary"></p><a class="button button-dark" href="consulta.html" id="consultation-link">Continuar para consulta</a></div><p class="result-disclaimer">Esta descoberta é apenas uma introdução, não uma definição fixa do seu estilo pessoal. Seu estilo de vida, preferências, proporções, coloração e objetivos contribuem para uma direção muito mais completa.</p><button class="text-button" id="restart-quiz" type="button">Recomeçar</button></section>
+pt/privacidade.html:9:<meta content="Learn how Not Normal Style collects, uses and protects the information submitted through consultation enquiries." name="description"/>
+pt/privacidade.html:11:<link href="https://notnormalstyle.com/privacy.html" rel="canonical"/>
+pt/privacidade.html:14:<meta content="Privacy Policy | Not Normal Style" property="og:title"/>
+pt/privacidade.html:15:<meta content="Learn how Not Normal Style collects, uses and protects the information submitted through consultation enquiries." property="og:description"/>
+pt/privacidade.html:21:<meta content="https://notnormalstyle.com/privacy.html" property="og:url"/>
+pt/privacidade.html:23:<meta content="Privacy Policy | Not Normal Style" name="twitter:title"/>
+pt/privacidade.html:24:<meta content="Learn how Not Normal Style collects, uses and protects the information submitted through consultation enquiries." name="twitter:description"/>
+pt/privacidade.html:36:<body class="privacy-page">
+pt/privacidade.html:52:<a href="services.html#discover">Descubra Seu Estilo</a>
+pt/privacidade.html:54:<a href="services.html#shopping">Compras e Experiências Especiais</a>
+pt/privacidade.html:56:<a href="services.html#corporate">Imagem Corporativa e Profissional</a>
+pt/privacidade.html:74:      arrange a consultation.
+pt/privacidade.html:97:      services and provide consultation-related communication.
+pt/consulta.html:11:<link href="https://notnormalstyle.com/consultation.html" rel="canonical"/>
+pt/consulta.html:14:<meta content="Request a Personal Image Consultation | Not Normal Style" property="og:title"/>
+pt/consulta.html:21:<meta content="https://notnormalstyle.com/consultation.html" property="og:url"/>
+pt/consulta.html:23:<meta content="Request a Personal Image Consultation | Not Normal Style" name="twitter:title"/>
+pt/consulta.html:28:<link href="../css/consultation-faq.css" rel="stylesheet"/>
+pt/consulta.html:37:<body class="consultation-page">
+pt/consulta.html:53:<a href="services.html#discover">Descubra Seu Estilo</a>
+pt/consulta.html:55:<a href="services.html#shopping">Compras e Experiências Especiais</a>
+pt/consulta.html:57:<a href="services.html#corporate">Imagem Corporativa e Profissional</a>
+pt/consulta.html:65:<section class="consultation-hero">
+pt/consulta.html:67:<h1 class="consultation-mobile-title">Comece com uma conversa.</h1>
+pt/consulta.html:71:<article><span>01</span><h2>Compartilhar</h2><p>Tell Camila Rades what brings you to Not Normal Style.</p></article>
+pt/consulta.html:75:<section class="consultation-form-section">
+pt/consulta.html:78:<h2 class="consultation-needs-title">Conte para nós o que você precisa.</h2>
+pt/consulta.html:86:<form action="https://formspree.io/f/mppdwrvz" class="consultation-form" id="consultation-form" method="POST" novalidate="">
+pt/consulta.html:87:<input name="_subject" type="hidden" value="New Consultation Request - Not Normal Style"/>
+pt/consulta.html:147:<div class="privacy-summary">
+pt/consulta.html:151:    to your enquiry and, where relevant, arrange a consultation.
+pt/consulta.html:159:<input id="privacy-acknowledgement" name="privacy-acknowledgement" required="" type="checkbox"/>
+pt/consulta.html:162:<p class="field-error" id="privacy-acknowledgement-error"></p>
+pt/consulta.html:168:<!-- Consultation FAQ -->
+pt/consulta.html:169:<section aria-labelledby="consultation-faq-title" class="consultation-faq">
+pt/consulta.html:170:<div class="consultation-faq__intro">
+pt/consulta.html:172:<h2 id="consultation-faq-title">Algumas perguntas práticas.</h2>
+pt/consulta.html:175:<div class="consultation-faq__items">
+pt/consulta.html:177:<summary><span>Preciso saber qual serviço eu preciso?</span><span aria-hidden="true" class="consultation-faq__icon">+</span></summary>
+pt/consulta.html:181:<summary><span>O que acontece depois que eu enviar o formulário?</span><span aria-hidden="true" class="consultation-faq__icon">+</span></summary>
+pt/consulta.html:185:<summary><span>Quando receberei uma resposta?</span><span aria-hidden="true" class="consultation-faq__icon">+</span></summary>
+pt/consulta.html:189:<summary><span>Quais idiomas estão disponíveis?</span><span aria-hidden="true" class="consultation-faq__icon">+</span></summary>
+pt/consulta.html:193:<summary><span>Os serviços estão disponíveis online?</span><span aria-hidden="true" class="consultation-faq__icon">+</span></summary>
+pt/consulta.html:197:<summary><span>O que devo incluir na minha solicitação?</span><span aria-hidden="true" class="consultation-faq__icon">+</span></summary>
+pt/consulta.html:201:<summary><span>O que devo evitar compartilhar?</span><span aria-hidden="true" class="consultation-faq__icon">+</span></summary>
+pt/consulta.html:205:<summary><span>Como as informações da minha solicitação são utilizadas?</span><span aria-hidden="true" class="consultation-faq__icon">+</span></summary>
+pt/consulta.html:208:<!-- Consultation reassurance FAQ -->
+pt/consulta.html:228:<div aria-hidden="true" aria-labelledby="success-modal-title" aria-modal="true" class="success-modal" id="consultation-success-modal" role="dialog">
+pt/sobre.html:9:<meta content="Discover Camila Rades' approach to personal image consulting, personal style, wardrobe, colour and individual expression." name="description"/>
+pt/sobre.html:11:<link href="https://notnormalstyle.com/about.html" rel="canonical"/>
+pt/sobre.html:14:<meta content="About Camila Rades | Not Normal Style" property="og:title"/>
+pt/sobre.html:15:<meta content="Discover Camila Rades' approach to personal image consulting, personal style, wardrobe, colour and individual expression." property="og:description"/>
+pt/sobre.html:21:<meta content="https://notnormalstyle.com/about.html" property="og:url"/>
+pt/sobre.html:23:<meta content="About Camila Rades | Not Normal Style" name="twitter:title"/>
+pt/sobre.html:24:<meta content="Discover Camila Rades' approach to personal image consulting, personal style, wardrobe, colour and individual expression." name="twitter:description"/>
+pt/sobre.html:34:  "url": "https://notnormalstyle.com/about.html",
+pt/sobre.html:56:<body class="about-page">
+pt/sobre.html:72:<a href="services.html#discover">Descubra Seu Estilo</a>
+pt/sobre.html:74:<a href="services.html#shopping">Compras e Experiências Especiais</a>
+pt/sobre.html:76:<a href="services.html#corporate">Imagem Corporativa e Profissional</a>
+pt/sobre.html:85:<section class="about-hero about-meet" id="meet-camila">
+pt/sobre.html:88:<p class="about-kicker">Fundadora da Not Normal Style · Consultora de Imagem Pessoal</p>
+pt/sobre.html:89:<h1 class="about-identity-title"><span>O estilo começa</span><span>com identidade.</span></h1>
+pt/sobre.html:90:<blockquote class="about-quote"><p>“Acredito que quando você se sente bem com o que veste, sente-se mais confiante sobre quem é.”</p><cite>Camila Rades</cite></blockquote>
+pt/sobre.html:92:<div class="about-portrait"><picture class="optimised-hero-picture">
+pt/sobre.html:97:<section class="about-chapter" id="where-it-began">
+pt/sobre.html:101:<h2 class="about-story-title"><span>A história por trás da</span><span>Not Normal Style.</span></h2>
+pt/sobre.html:109:<section class="about-chapter chapter-dark" id="experience">
+pt/sobre.html:113:<h2 class="about-experience-title"><span>Experiência construída</span><span>por mais de duas</span><span>décadas de experiência na moda.</span></h2>
+pt/sobre.html:121:<section class="about-chapter" id="why-not-normal">
+pt/sobre.html:125:<h2 class="about-fit-title"><span>Não foi feito</span><span>para se encaixar.</span></h2>
+pt/sobre.html:134:<section class="about-chapter chapter-dark" id="philosophy">
+pt/sobre.html:138:<h2 class="about-philosophy-title"><span>Seu estilo.</span><span>Suas regras.</span></h2>
+pt/sobre.html:146:<section class="about-closing about-closing-centred">
+pt/sobre.html:148:<h2 class="about-closing-title"><span class="closing-line"><span class="closing-phrase">Não foi feito</span><span class="closing-phrase">para se encaixar.</span></span><span class="closing-line"><span class="closing-phrase">Feito para</span><span class="closing-phrase">se destacar.</span></span></h2>
+pt/sobre.html:149:<p class="about-closing-copy">Descubra uma imagem pessoal que pareça autêntica, confiante e verdadeiramente sua.</p>
+pt/sobre.html:152:<div class="about-closing-actions">
