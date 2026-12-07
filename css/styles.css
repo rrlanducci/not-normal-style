@@ -4094,48 +4094,6 @@ footer {
 }
 
 
-/* MATCH ABOUT EXPERIENCE TYPOGRAPHY */
-/* Chapter 02 now uses the same typography as every other About chapter h2. */
-#experience .about-experience-title {
-  font-family: "Playfair Display", Georgia, serif !important;
-  font-style: normal !important;
-  font-weight: 400 !important;
-  letter-spacing: -.035em !important;
-  line-height: .98 !important;
-}
-
-@media (min-width: 1100px) {
-  #experience .about-experience-title {
-    font-size: clamp(3.8rem, 4.55vw, 5.6rem) !important;
-  }
-
-  #experience .about-experience-title span {
-    display: block !important;
-    white-space: nowrap !important;
-  }
-}
-
-@media (min-width: 761px) and (max-width: 1099px) {
-  #experience .about-experience-title {
-    font-size: clamp(2.9rem, 5vw, 4.15rem) !important;
-  }
-
-  #experience .about-experience-title span {
-    white-space: normal !important;
-  }
-}
-
-@media (max-width: 760px) {
-  #experience .about-experience-title {
-    font-size: clamp(2.75rem, 13vw, 4rem) !important;
-  }
-
-  #experience .about-experience-title span {
-    white-space: normal !important;
-  }
-}
-
-
 /* FINAL ABOUT EXPERIENCE REALIGNMENT */
 /* Chapter 02 uses exactly the same desktop guides as Chapters 01, 03 and 04. */
 @media (min-width: 1100px) {
