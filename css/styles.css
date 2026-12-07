@@ -10,7 +10,10 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+}
 body { margin: 0; color: var(--black); background: var(--white); font-family: "DM Sans", Arial, sans-serif; line-height: 1.6; }
 a { color: inherit; }
 
@@ -289,23 +292,6 @@ nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 
     text-transform: none;
   }
 
-.language-switch {
-    margin-top: 1rem;
-    padding-top: 1rem;
-    border-top: 1px solid rgba(0,0,0,0.08);
-}
-
-.language-switch a {
-    text-decoration: none;
-    color: inherit;
-    opacity: 0.75;
-    font-size: 0.9rem;
-    transition: opacity 0.2s ease;
-}
-
-.language-switch a:hover {
-    opacity: 1;
-}
 
   /* Reduce the dramatic heading slightly so it fits a phone comfortably. */
   .services-section h2 {
@@ -5039,22 +5025,7 @@ footer {
 }
 
 
-/* FINAL MOBILE INDEX CONSULTATION AND HEADER V2 */
-@media (max-width: 1099px) {
-  .site-header {
-    position: sticky !important;
-    top: 0 !important;
-    z-index: 1000 !important;
-    transform: translateZ(0);
-    isolation: isolate;
-  }
-
-  .site-header nav,
-  .site-header #main-navigation {
-    top: 100% !important;
-    z-index: 999 !important;
-  }
-}
+/* FINAL MOBILE INDEX AND CONSULTATION V2 */
 
 @media (max-width: 760px) {
   /* Homepage Services heading. */
