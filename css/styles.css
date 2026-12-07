@@ -2222,69 +2222,6 @@ footer {
   white-space: nowrap;
 }
 
-/* Wide desktop: one complete line. */
-@media (min-width: 1180px) {
-  .brand-positioning-cta .positioning-title {
-    display: flex;
-    flex-wrap: nowrap;
-    justify-content: center;
-    gap: .18em;
-    font-size: clamp(4.25rem, 5.8vw, 5.8rem) !important;
-  }
-}
-
-/* Laptop and tablet: two balanced phrase lines. */
-@media (min-width: 761px) and (max-width: 1179px) {
-  .brand-positioning-cta .positioning-title span {
-    display: block;
-  }
-}
-
-/* Phone: two protected phrase lines, never a single orphan word. */
-@media (max-width: 760px) {
-  .brand-positioning-cta .positioning-title {
-    display: block;
-    font-size: clamp(3rem, 14vw, 4.25rem) !important;
-  }
-
-  .brand-positioning-cta .positioning-title span {
-    display: block;
-    white-space: nowrap;
-  }
-}
-
-/* LARGE TABLET POSITIONING HEADLINE */
-/* 900 px and wider: use one complete line, scaled to the available width. */
-@media (min-width: 900px) {
-  .brand-positioning-cta .positioning-title {
-    display: flex !important;
-    flex-wrap: nowrap !important;
-    justify-content: center;
-    gap: .18em;
-    width: 100%;
-    max-width: 100%;
-    font-size: clamp(3.35rem, 5.6vw, 5.8rem) !important;
-    white-space: nowrap;
-  }
-
-  .brand-positioning-cta .positioning-title span {
-    display: inline-block !important;
-    white-space: nowrap !important;
-  }
-}
-
-/* Below 900 px: retain two protected phrase lines. */
-@media (max-width: 899px) {
-  .brand-positioning-cta .positioning-title {
-    display: block !important;
-    white-space: normal;
-  }
-
-  .brand-positioning-cta .positioning-title span {
-    display: block !important;
-    white-space: nowrap !important;
-  }
-}
 
 
 /* IPAD MINI HERO BALANCE */
