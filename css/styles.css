@@ -36,18 +36,14 @@ h3 { margin: 14px 0; font-family: "Playfair Display", Georgia, serif; font-size:
 .button:hover, .button:focus-visible { color: var(--white); background: var(--black); }
 .split-section { display: grid; grid-template-columns: 1.4fr .6fr; gap: 80px; align-items: end; }
 
-.section-dark, .investment { width: 100%; color: var(--white); background: var(--black); }
+.section-dark { width: 100%; color: var(--white); background: var(--black); }
 .section-inner { width: min(100% - 48px, var(--content-width)); margin: 0 auto; padding: 120px 0; }
-.section-dark .eyebrow, .investment .eyebrow { color: #aaa89f; }
+.section-dark .eyebrow { color: #aaa89f; }
 .service-number, .process-grid span { color: #8f8d85; font-size: .7rem; letter-spacing: .15em; }
 
 .process-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 72px; border-top: 1px solid var(--line); }
 .process-grid article { padding-top: 32px; }
 .process-grid p { color: var(--grey); }
-.investment { background: #25241f; }
-.investment-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 90px; align-items: start; }
-.investment-inner p { color: #c4c1b8; }
-.investment-inner .large-copy { margin-top: 0; color: var(--white); font-family: "Playfair Display", Georgia, serif; font-size: 2rem; line-height: 1.25; }
 .text-link { display: inline-block; margin-top: 28px; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; }
 
 .contact { text-align: center; }
@@ -63,7 +59,7 @@ footer { display: flex; justify-content: space-between; width: min(100% - 48px, 
   nav { position: absolute; top: 100%; right: 0; left: 0; display: none; flex-direction: column; gap: 18px; padding: 24px; border-bottom: 1px solid var(--line); background: var(--white); }
   nav.is-open { display: flex; }
   .hero, .section, .section-inner { padding-top: 80px; padding-bottom: 80px; }
-  .split-section, .investment-inner { grid-template-columns: 1fr; gap: 28px; }
+  .split-section { grid-template-columns: 1fr; gap: 28px; }
   .process-grid { gap: 24px; }
   footer { flex-direction: column; }
 }
@@ -5029,4 +5025,80 @@ footer {
     width: 100%;
     min-width: 0;
   }
+}
+
+/* Balanced homepage hero for English and Portuguese desktop layouts. */
+@media (min-width: 1100px) {
+  .home-page .hero {
+    grid-template-columns: minmax(0, 1.18fr) minmax(380px, .82fr);
+    column-gap: 56px;
+  }
+
+  .home-page .hero-content {
+    width: 100%;
+    max-width: none;
+  }
+
+  .home-page .hero h1 {
+    width: 100%;
+    max-width: 100%;
+    font-size: clamp(5rem, 7.2vw, 7rem);
+    line-height: .94;
+  }
+
+  .home-page .hero h1 br {
+    display: block;
+  }
+
+  .home-page .hero-image {
+    width: 100%;
+    max-width: 520px;
+    justify-self: end;
+  }
+}
+
+/* Homepage hero: two centred phrase lines in both languages. */
+.home-page .hero h1 {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-right: auto !important;
+  margin-left: auto !important;
+  text-align: center !important;
+}
+
+.home-page .hero h1 span {
+  display: block;
+  white-space: nowrap;
+}
+
+/* Centre the homepage hero copy and action in both languages. */
+.home-page .hero-content {
+  text-align: center;
+}
+
+.home-page .hero .eyebrow,
+.home-page .hero .introduction {
+  width: 100%;
+  max-width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center;
+}
+
+.home-page .hero-actions {
+  width: 100%;
+  justify-content: center;
+}
+
+.home-page .hero-actions .button {
+  align-self: auto;
+}
+
+/* Keep the homepage hero eyebrow in its original alignment. */
+.home-page .hero .eyebrow {
+  width: 100%;
+  max-width: 100%;
+  margin-right: 0;
+  margin-left: 0;
+  text-align: left;
 }
