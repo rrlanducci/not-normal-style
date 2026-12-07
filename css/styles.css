@@ -5515,3 +5515,22 @@ footer {
     font-size: .8rem;
   }
 }
+
+/* Portuguese mobile positioning heading overflow fix */
+@media (max-width: 760px) {
+  html[lang="pt-BR"] .brand-positioning-cta .positioning-title {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: clamp(2.7rem, 11.5vw, 3.65rem) !important;
+    line-height: .96 !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+  }
+
+  html[lang="pt-BR"] .brand-positioning-cta .positioning-title span {
+    display: block !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+    text-wrap: balance;
+  }
+}
