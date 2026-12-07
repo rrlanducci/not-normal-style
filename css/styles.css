@@ -304,9 +304,6 @@ nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 
 
 
 /* BRAND STRENGTHENING AND ABOUT PAGE */
-.logo { display:flex; align-items:center; gap:12px; }
-.logo img { width:48px; height:48px; object-fit:contain; }
-.logo span { white-space:nowrap; }
 .brand-positioning { display:grid; grid-template-columns:.55fr 1.45fr; gap:90px; align-items:center; width:min(100% - 48px,var(--content-width)); margin:0 auto; padding:120px 0; }
 .brand-seal img { display:block; width:min(100%,340px); height:auto; }
 .brand-positioning h2 { font-size:clamp(3rem,7vw,6rem); }
@@ -327,8 +324,6 @@ nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 
 .about-availability .button { margin:22px 24px 0 0; }
 .text-link-light { color:var(--white); }
 @media (max-width: 760px) {
-  .logo img { width:40px; height:40px; }
-  .logo span { display:none; }
   .brand-positioning,.about-hero,.about-story,.about-availability { grid-template-columns:1fr; gap:42px; }
   .brand-positioning { padding:80px 0; }
   .brand-seal img { width:180px; }
