@@ -169,7 +169,7 @@ footer { display: flex; justify-content: space-between; width: min(100% - 48px, 
 .services-closing > p:not(.eyebrow) { max-width:650px; margin:34px 0; color:#c9c7bf; }
 .button-light { border-color:var(--white); color:var(--white); }
 .button-light:hover,.button-light:focus-visible { color:var(--black); background:var(--white); }
-@media (max-width:760px) {
+@media (max-width: 760px) {
  .services-intro,.service-group { grid-template-columns:1fr; gap:34px; }
  .services-intro { margin-bottom:64px; }
  .service-group { padding:54px 0; }
@@ -202,7 +202,7 @@ nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 
 .preview-grid span { color: var(--grey); font-size: .68rem; letter-spacing: .15em; }
 .preview-grid h3 { max-width: 430px; }
 .service-group { scroll-margin-top: 100px; }
-@media (max-width:760px) {
+@media (max-width: 760px) {
   .nav-submenu { width: 100%; }
   .nav-submenu-topline { justify-content: flex-end; }
   .submenu { position: static; width: 100%; margin-top: 10px; padding: 14px 0; border-width: 1px 0 0; box-shadow: none; background: transparent; text-align: right; }
@@ -332,7 +332,7 @@ nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 
 .about-availability p { color:#c9c7bf; }
 .about-availability .button { margin:22px 24px 0 0; }
 .text-link-light { color:var(--white); }
-@media (max-width:760px) {
+@media (max-width: 760px) {
   .logo img { width:40px; height:40px; }
   .logo span { display:none; }
   .brand-positioning,.about-hero,.about-story,.about-availability { grid-template-columns:1fr; gap:42px; }
@@ -603,7 +603,7 @@ nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 
 .legal-page section > :not(h2) { grid-column:2; }
 .legal-page section p,.legal-page section ul { max-width:760px; }
 .legal-placeholder { background:#faf1d8; color:#5d4a1f; }
-@media (max-width:760px) {
+@media (max-width: 760px) {
   .consultation-hero,.legal-page { padding-top:88px; }
   .journey-steps,.consultation-form-section,.legal-page section { grid-template-columns:1fr; gap:30px; }
   .journey-steps { padding-bottom:80px; }
@@ -1722,7 +1722,7 @@ footer {
   text-align: center;
 }
 
-@media (max-width: 1100px) and (min-width: 761px) {
+@media (min-width: 761px) and (max-width: 1099px) {
   .homepage-philosophy .philosophy-title {
     font-size: clamp(3.2rem, 5.2vw, 4.7rem);
   }
