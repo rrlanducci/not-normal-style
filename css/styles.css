@@ -5019,3 +5019,12 @@ footer {
     white-space: normal !important;
   }
 }
+
+/* Keep the branded 404 heading consistent with the shared centred-heading system. */
+.not-found-page h1 {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-right: auto !important;
+  margin-left: auto !important;
+  text-align: center !important;
+}
