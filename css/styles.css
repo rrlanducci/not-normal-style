@@ -301,7 +301,6 @@ nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 
 
 /* BRAND STRENGTHENING AND ABOUT PAGE */
 .brand-positioning { display:grid; grid-template-columns:.55fr 1.45fr; gap:90px; align-items:center; width:min(100% - 48px,var(--content-width)); margin:0 auto; padding:120px 0; }
-.brand-seal img { display:block; width:min(100%,340px); height:auto; }
 .brand-positioning h2 { font-size:clamp(3rem,7vw,6rem); }
 .brand-positioning > div:last-child > p:not(.eyebrow) { max-width:650px; margin:34px 0; font-size:1.08rem; }
 .text-link-dark,.text-link-light { display:inline-block; font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; text-underline-offset:6px; }
@@ -309,23 +308,17 @@ nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 
 .method-intro { max-width:660px; margin:32px 0 0; color:var(--grey); font-size:1.08rem; }
 .about-hero { display:grid; grid-template-columns:1fr .72fr; gap:72px; align-items:center; width:min(100% - 48px,var(--content-width)); margin:0 auto; padding:90px 0 120px; }
 .about-hero h1 { font-size:clamp(4rem,9vw,8rem); }
-.about-lead { max-width:680px; margin-top:36px; font-size:1.15rem; }
 .about-portrait { height:min(72vh,760px); min-height:520px; overflow:hidden; }
 .about-portrait img { width:100%; height:100%; object-fit:cover; }
 .about-story { display:grid; grid-template-columns:.45fr 1.55fr; gap:80px; }
 .about-story h2 { font-size:clamp(3rem,6vw,5.5rem); }
 .about-story div p { max-width:720px; margin-top:32px; font-size:1.05rem; }
-.about-availability { display:grid; grid-template-columns:1fr 1fr; gap:80px; padding:120px max(24px,calc((100% - var(--content-width))/2)); color:var(--white); background:#25241f; }
-.about-availability p { color:#c9c7bf; }
-.about-availability .button { margin:22px 24px 0 0; }
 .text-link-light { color:var(--white); }
 @media (max-width: 760px) {
-  .brand-positioning,.about-hero,.about-story,.about-availability { grid-template-columns:1fr; gap:42px; }
+  .brand-positioning,.about-hero,.about-story { grid-template-columns:1fr; gap:42px; }
   .brand-positioning { padding:80px 0; }
-  .brand-seal img { width:180px; }
   .about-hero { padding:64px 0 80px; }
   .about-portrait { height:62vh; min-height:420px; }
-  .about-availability { padding-top:80px; padding-bottom:80px; }
 }
 
 
@@ -5101,4 +5094,133 @@ footer {
   margin-right: 0;
   margin-left: 0;
   text-align: left;
+}
+
+/* Shared English and Portuguese About hero composition. */
+@media (min-width: 1100px) {
+  .about-page .about-hero.about-meet {
+    grid-template-columns: minmax(0, 1fr) 368px !important;
+    column-gap: 72px !important;
+    align-items: start !important;
+  }
+
+  .about-page .about-meet > div:first-child {
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    padding-top: 0;
+  }
+
+  .about-page .about-meet .about-identity-title {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: clamp(5rem, 7vw, 7.4rem) !important;
+    line-height: .94 !important;
+  }
+
+  .about-page .about-meet .about-portrait {
+    width: 368px;
+    height: 720px;
+    min-height: 0;
+    justify-self: end;
+    overflow: hidden;
+  }
+
+  .about-page .about-meet .about-portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+  }
+
+  .about-page .about-meet > div:first-child .about-quote {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+/* Shared English and Portuguese About layout on phone widths. */
+@media (max-width: 760px) {
+  .about-page .about-hero.about-meet {
+    display: flex !important;
+    flex-direction: column !important;
+    width: calc(100% - (2 * var(--layout-gutter))) !important;
+    max-width: var(--layout-max) !important;
+    gap: 42px !important;
+    overflow: visible !important;
+  }
+
+  .about-page .about-meet > div:first-child {
+    order: 1;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .about-page .about-meet .about-identity-title {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: clamp(3.2rem, 15vw, 4.35rem) !important;
+    line-height: .94 !important;
+    text-align: center !important;
+  }
+
+  .about-page .about-meet .about-identity-title span {
+    display: block !important;
+    white-space: normal !important;
+  }
+
+  .about-page .about-meet > div:first-child .about-quote {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-top: 40px !important;
+    padding: 24px 0 0 20px !important;
+  }
+
+  .about-page .about-meet > div:first-child .about-quote p {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: clamp(1.55rem, 7.3vw, 2.1rem) !important;
+    line-height: 1.28 !important;
+  }
+
+  .about-page .about-meet .about-portrait {
+    order: 2;
+    grid-column: auto !important;
+    width: 100% !important;
+    height: min(112vw, 620px) !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+  }
+
+  .about-page .about-meet .about-portrait picture,
+  .about-page .about-meet .about-portrait img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  .about-page .about-meet .about-portrait img {
+    object-fit: cover !important;
+    object-position: center center !important;
+  }
+
+  /* Keep the complete brand name together in numbered chapter headings. */
+  .about-page .about-story-title span:last-child {
+    display: block !important;
+    white-space: nowrap !important;
+  }
+}
+
+/* Keep the complete Not Normal Style brand name together on tablet. */
+@media (min-width: 761px) and (max-width: 1099px) {
+  .about-page #where-it-began .about-story-title {
+    font-size: clamp(2.6rem, 4.4vw, 3.65rem) !important;
+  }
+
+  .about-page #where-it-began .about-story-title span:last-child {
+    display: block !important;
+    white-space: nowrap !important;
+  }
 }
