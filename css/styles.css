@@ -5343,3 +5343,64 @@ footer {
     max-width: 980px;
   }
 }
+
+/* Shared English and Portuguese Shopping and Corporate category headings. */
+@media (min-width: 1100px) {
+  .services-page #shopping .service-group-heading h3,
+  .services-page #corporate .service-group-heading h3 {
+    width: 100%;
+    max-width: 100%;
+    font-size: clamp(3rem, 3.35vw, 3.85rem) !important;
+    line-height: .98 !important;
+  }
+
+  .services-page #shopping .service-group-heading h3 > span,
+  .services-page #corporate .service-group-heading h3 > span {
+    display: block;
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 1099px) {
+  .services-page #shopping .service-group-heading h3,
+  .services-page #corporate .service-group-heading h3 {
+    font-size: clamp(2.55rem, 4.3vw, 3.4rem) !important;
+    line-height: .98 !important;
+  }
+
+  .services-page #shopping .service-group-heading h3 > span,
+  .services-page #corporate .service-group-heading h3 > span {
+    display: block;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 760px) {
+  .services-page #shopping .service-group-heading h3 > span,
+  .services-page #corporate .service-group-heading h3 > span {
+    white-space: normal;
+    text-wrap: balance;
+  }
+}
+
+/* Longer Portuguese category names need a slightly smaller desktop scale. */
+@media (min-width: 1100px) {
+  html[lang="pt-BR"] .services-page #shopping .service-group-heading h3,
+  html[lang="pt-BR"] .services-page #corporate .service-group-heading h3 {
+    max-width: 92% !important;
+    font-size: clamp(2.65rem, 2.95vw, 3.4rem) !important;
+    line-height: .98 !important;
+  }
+}
+
+/* Portuguese Corporate heading: exactly two balanced lines. */
+@media (min-width: 761px) {
+  html[lang="pt-BR"] .services-page #corporate .service-group-heading h3 {
+    font-size: clamp(2.4rem, 2.7vw, 3.15rem) !important;
+  }
+
+  html[lang="pt-BR"] .services-page #corporate .service-group-heading h3 > span {
+    display: block !important;
+    white-space: nowrap !important;
+  }
+}
