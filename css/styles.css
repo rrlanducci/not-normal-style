@@ -39,10 +39,6 @@ h3 { margin: 14px 0; font-family: "Playfair Display", Georgia, serif; font-size:
 .section-dark, .investment { width: 100%; color: var(--white); background: var(--black); }
 .section-inner { width: min(100% - 48px, var(--content-width)); margin: 0 auto; padding: 120px 0; }
 .section-dark .eyebrow, .investment .eyebrow { color: #aaa89f; }
-.services-grid { display: grid; grid-template-columns: repeat(2, 1fr); margin-top: 72px; border-top: 1px solid #44443f; }
-.services-grid article { padding: 42px 42px 42px 0; border-bottom: 1px solid #44443f; }
-.services-grid article:nth-child(even) { padding-left: 42px; border-left: 1px solid #44443f; }
-.services-grid article p:last-child { max-width: 480px; color: #bcbab1; }
 .service-number, .process-grid span { color: #8f8d85; font-size: .7rem; letter-spacing: .15em; }
 
 .process-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 72px; border-top: 1px solid var(--line); }
@@ -68,8 +64,6 @@ footer { display: flex; justify-content: space-between; width: min(100% - 48px, 
   nav.is-open { display: flex; }
   .hero, .section, .section-inner { padding-top: 80px; padding-bottom: 80px; }
   .split-section, .investment-inner { grid-template-columns: 1fr; gap: 28px; }
-  .services-grid, .process-grid { grid-template-columns: 1fr; }
-  .services-grid article, .services-grid article:nth-child(even) { padding: 32px 0; border-left: 0; }
   .process-grid { gap: 24px; }
   footer { flex-direction: column; }
 }
@@ -5027,4 +5021,17 @@ footer {
   margin-right: auto !important;
   margin-left: auto !important;
   text-align: center !important;
+}
+
+/* Stack the homepage Method cards on phone widths. */
+@media (max-width: 760px) {
+  .homepage-method .process-grid {
+    grid-template-columns: 1fr !important;
+    gap: 24px;
+  }
+
+  .homepage-method .process-grid article {
+    width: 100%;
+    min-width: 0;
+  }
 }
