@@ -1218,19 +1218,6 @@ footer {
 
 
 /* HOMEPAGE DETAIL POLISH */
-/* Keep the dark positioning copy visually connected as one thought. */
-.brand-positioning-cta > div > p {
-  margin-top: 0;
-  margin-bottom: 12px;
-}
-
-.brand-positioning-cta h2 + p {
-  margin-top: 22px;
-}
-
-.brand-positioning-cta > div > p:last-of-type {
-  margin-bottom: 24px;
-}
 
 /* Strengthen supporting-copy contrast on the stone Services background. */
 .homepage-services .services-intro > p {
@@ -1306,9 +1293,6 @@ footer {
 }
 
 @media (max-width: 760px) {
-  .brand-positioning-cta h2 + p {
-    margin-top: 20px;
-  }
 
   .homepage-services .section-inner > .services-guidance {
     width: auto;
@@ -1318,22 +1302,6 @@ footer {
 
 
 /* FINAL HOMEPAGE SPACING AND ALIGNMENT */
-/* The two positioning paragraphs should read as consecutive sentences, not separate blocks. */
-.brand-positioning-cta > div > p {
-  margin: 0;
-}
-
-.brand-positioning-cta h2 + p {
-  margin-top: 20px;
-}
-
-.brand-positioning-cta > div > p + p {
-  margin-top: 5px;
-}
-
-.brand-positioning-cta > div > p:last-of-type {
-  margin-bottom: 22px;
-}
 
 /* Centre the Services supporting copy within the right half of the introduction grid. */
 .homepage-services .services-intro > p {
@@ -1388,9 +1356,6 @@ footer {
     gap: 6px;
   }
 
-  .brand-positioning-cta > div > p + p {
-    margin-top: 7px;
-  }
 }
 
 
@@ -1401,22 +1366,6 @@ footer {
   gap: 0 !important;
 }
 
-.brand-positioning-cta > div > p {
-  margin: 0 !important;
-  padding: 0;
-}
-
-.brand-positioning-cta h2 + p {
-  margin-top: 18px !important;
-}
-
-.brand-positioning-cta > div > p + p {
-  margin-top: 2px !important;
-}
-
-.brand-positioning-cta > div > p:last-of-type {
-  margin-bottom: 20px !important;
-}
 
 /* Align the Philosophy title with the beginning of the right-hand copy. */
 .homepage-philosophy {
@@ -1481,18 +1430,10 @@ footer {
     margin-top: 0;
   }
 
-  .brand-positioning-cta > div > p + p {
-    margin-top: 3px !important;
-  }
 }
 
 
 /* HOMEPAGE SECTION BALANCE */
-/* Keep the two positioning ideas distinct with a subtle, deliberate gap. */
-.brand-positioning-cta > div > p + p {
-  margin-top: 10px !important;
-}
-
 /* Centre the complete left Philosophy block against the right copy column. */
 .homepage-philosophy {
   align-items: stretch !important;
