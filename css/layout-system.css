@@ -170,24 +170,6 @@
   padding-inline: max(var(--layout-gutter), calc((100% - var(--layout-max)) / 2)) !important;
 }
 
-/* Style Discovery should use the computer canvas instead of retaining a narrow reading column. */
-@media (min-width: 1100px) {
-  .style-quiz-page .quiz-intro,
-  .style-quiz-page .quiz-shell,
-  .style-quiz-page .quiz-result {
-    width: min(calc(100% - (2 * var(--layout-gutter))), var(--layout-max));
-    max-width: var(--layout-max);
-  }
-  .style-quiz-page .quiz-intro > p:not(.eyebrow),
-  .style-quiz-page .quiz-result > p,
-  .style-quiz-page .question-help {
-    width: 100%;
-    max-width: none;
-  }
-  .style-quiz-page .quiz-intro > p:not(.eyebrow) {
-    white-space: nowrap;
-  }
-}
 
 /* Preserve the intended word boundary when the About heading uses phrase spans. */
 .about-page .about-fit-title span + span::before {
