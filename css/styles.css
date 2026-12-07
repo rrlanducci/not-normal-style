@@ -250,6 +250,24 @@ nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 
     font-size: 1rem;
   }
 
+  .language-switch {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(0,0,0,0.08);
+}
+
+.language-switch a {
+    text-decoration: none;
+    color: inherit;
+    opacity: 0.75;
+    font-size: 0.9rem;
+    transition: opacity 0.2s ease;
+}
+
+.language-switch a:hover {
+    opacity: 1;
+}
+
   /* Present categories as a compact editorial list. */
   .submenu {
     margin: 0;
@@ -270,6 +288,24 @@ nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 
     line-height: 1.45;
     text-transform: none;
   }
+
+.language-switch {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(0,0,0,0.08);
+}
+
+.language-switch a {
+    text-decoration: none;
+    color: inherit;
+    opacity: 0.75;
+    font-size: 0.9rem;
+    transition: opacity 0.2s ease;
+}
+
+.language-switch a:hover {
+    opacity: 1;
+}
 
   /* Reduce the dramatic heading slightly so it fits a phone comfortably. */
   .services-section h2 {
