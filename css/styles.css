@@ -4898,3 +4898,124 @@ footer {
     margin-bottom: 30px;
   }
 }
+/* Compact navigation for tablet and narrower desktop widths. */
+@media (min-width: 761px) and (max-width: 1099px) {
+  .menu-button {
+    display: block;
+  }
+
+  .site-header nav,
+  .site-header #main-navigation {
+    position: absolute;
+    top: 100%;
+    right: 24px;
+    left: auto;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    width: min(360px, calc(100vw - 48px));
+    max-height: calc(100vh - 96px);
+    padding: 18px 24px 24px;
+    overflow-y: auto;
+    border: 1px solid var(--line);
+    background: var(--white);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .12);
+  }
+
+  .site-header nav.is-open,
+  .site-header #main-navigation.is-open {
+    display: flex;
+  }
+
+  #main-navigation > a,
+  #main-navigation .nav-submenu-topline {
+    width: 100%;
+    min-height: 50px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  #main-navigation > a {
+    display: flex;
+    align-items: center;
+  }
+
+  #main-navigation .nav-submenu-topline {
+    justify-content: space-between;
+  }
+
+  #main-navigation .submenu {
+    position: static;
+    width: 100%;
+    margin: 0;
+    padding: 10px 0 12px 18px;
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+  }
+
+  #main-navigation .language-switch {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+  }
+}
+
+/* Prevent protected heading phrases from being clipped on very small phones. */
+@media (max-width: 360px) {
+  .brand-positioning-cta .positioning-title {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: clamp(2.55rem, 12vw, 3.05rem) !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+  }
+
+  .brand-positioning-cta .positioning-title span,
+  #why-not-normal .about-fit-title span,
+  .about-closing .closing-phrase {
+    white-space: normal !important;
+  }
+
+  #why-not-normal .about-fit-title,
+  .about-closing .about-closing-title {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: clamp(2.55rem, 12vw, 3.05rem) !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+  }
+}
+
+/* Consistent centred editorial headings across all screen sizes. */
+.brand-positioning-cta .positioning-title,
+.homepage-philosophy .philosophy-title,
+.homepage-method .method-title,
+.homepage-services .services-title,
+.homepage-contact .contact-title,
+.about-page .about-hero h1,
+.about-page .about-story-title,
+.about-page .about-experience-title,
+.about-page .about-fit-title,
+.about-page .about-philosophy-title,
+.about-page .about-closing-title {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-right: auto !important;
+  margin-left: auto !important;
+  text-align: center !important;
+}
+
+/* Portuguese About Chapter 03: keep the longer title inside its grid column. */
+@media (min-width: 1100px) {
+  html[lang="pt-BR"] #why-not-normal .about-fit-title {
+    font-size: clamp(2.85rem, 3.25vw, 4rem) !important;
+    line-height: .98 !important;
+  }
+
+  html[lang="pt-BR"] #why-not-normal .about-fit-title span {
+    display: block !important;
+    white-space: normal !important;
+  }
+}
