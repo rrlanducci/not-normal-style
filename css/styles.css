@@ -2350,50 +2350,6 @@ footer {
 }
 
 
-/* RESPONSIVE DESKTOP COPY WIDTH */
-/* Wide screens: let supporting sentences use the space that is available. */
-@media (min-width: 1180px) {
-  .brand-positioning-cta .positioning-copy {
-    width: min(100%, 1180px);
-    max-width: 1180px;
-  }
-
-  .brand-positioning-cta .positioning-copy > p {
-    width: 100%;
-    max-width: none;
-    text-wrap: pretty;
-  }
-
-  .homepage-contact .section-copy {
-    width: min(100%, 1120px);
-    max-width: 1120px;
-    text-wrap: pretty;
-  }
-}
-
-/* Standard desktop and large tablets: retain a comfortable intermediate measure. */
-@media (min-width: 900px) and (max-width: 1179px) {
-  .brand-positioning-cta .positioning-copy {
-    width: min(100%, 920px);
-    max-width: 920px;
-  }
-
-  .homepage-contact .section-copy {
-    width: min(100%, 880px);
-    max-width: 880px;
-  }
-}
-
-/* Mobile and smaller tablets keep the established readable wrapping. */
-@media (max-width: 899px) {
-  .brand-positioning-cta .positioning-copy,
-  .homepage-contact .section-copy {
-    width: 100%;
-    max-width: 100%;
-  }
-}
-
-
 /* DARK SECTION COPY RHYTHM */
 .homepage-contact .section-copy span {
   display: inline;
