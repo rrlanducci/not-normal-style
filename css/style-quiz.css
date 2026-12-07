@@ -55,68 +55,6 @@
   max-width: 1050px;
 }
 
-/* Full-bleed recommendation band on laptop and desktop. */
-.style-quiz-page .result-service {
-  box-sizing: border-box;
-  width: 100vw;
-  max-width: none;
-  margin-top: 64px;
-  margin-right: 0;
-  margin-left: calc(50% - 50vw);
-  padding: 64px max(24px, calc((100vw - 1440px) / 2));
-}
-
-.style-quiz-page .result-service > * {
-  max-width: 1180px;
-}
-
-/* Wide screens: use more horizontal space without making prose too long. */
-@media (min-width: 1280px) {
-  .style-quiz-page .quiz-intro,
-  .style-quiz-page .quiz-shell,
-  .style-quiz-page .quiz-result {
-    width: min(100% - 80px, 1440px);
-  }
-
-  .style-quiz-page .answer-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
-  }
-
-  .style-quiz-page .result-grid {
-    gap: 96px;
-  }
-}
-
-/* Tablet: preserve comfortable gutters and let cards stack when needed. */
-@media (min-width: 761px) and (max-width: 1099px) {
-  .style-quiz-page .quiz-intro,
-  .style-quiz-page .quiz-shell,
-  .style-quiz-page .quiz-result {
-    width: min(100% - 64px, 1000px);
-  }
-
-  .style-quiz-page .result-service {
-    padding: 52px 32px;
-  }
-}
-
-/* Phone: full-width band with compact, safe padding. */
-@media (max-width: 760px) {
-  .style-quiz-page .quiz-intro,
-  .style-quiz-page .quiz-shell,
-  .style-quiz-page .quiz-result {
-    width: calc(100% - 48px);
-  }
-
-  .style-quiz-page .result-service {
-    width: 100vw;
-    margin-right: 0;
-    margin-left: calc(50% - 50vw);
-    padding: 38px 24px;
-  }
-}
-
 /* Style Discovery desktop composition v2 */
 .style-quiz-page {
   overflow-x: clip;
@@ -226,3 +164,12 @@
   }
 }
 
+/* Keep answer cards equal in height within each grid row. */
+.style-quiz-page .answer-grid label {
+  display: flex;
+}
+
+.style-quiz-page .answer-grid label > span {
+  width: 100%;
+  height: 100%;
+}

@@ -276,48 +276,8 @@
   }
 }
 
-/* Desktop polish: quiz, About quote and Privacy rhythm */
+/* Desktop polish: About quote and Privacy rhythm */
 @media (min-width: 1100px) {
-  /* Style Discovery intro: retain editorial scale, but keep the action visible. */
-  .style-quiz-page .quiz-intro {
-    padding-top: 52px !important;
-    padding-bottom: 64px;
-  }
-  .style-quiz-page .quiz-intro h1 {
-    max-width: 1120px;
-    font-size: clamp(5rem, 7.2vw, 7.2rem);
-    line-height: .91;
-  }
-  .style-quiz-page .quiz-intro-copy {
-    max-width: 1000px;
-    margin-top: 26px;
-    margin-bottom: 12px;
-    font-size: clamp(1.35rem, 1.8vw, 1.75rem);
-    line-height: 1.32;
-  }
-  .style-quiz-page .quiz-intro-note {
-    max-width: 980px;
-    margin-bottom: 24px;
-    line-height: 1.5;
-  }
-
-  /* Seven answers become an intentional 4 + centred 3 composition. */
-  .style-quiz-page .answer-grid {
-    grid-template-columns: repeat(8, minmax(0, 1fr));
-  }
-  .style-quiz-page .answer-grid > label {
-    grid-column: span 2;
-  }
-  .style-quiz-page .answer-grid > label:nth-child(5):nth-last-child(3) {
-    grid-column: 2 / span 2;
-  }
-  .style-quiz-page .answer-grid > label:nth-child(6):nth-last-child(2) {
-    grid-column: 4 / span 2;
-  }
-  .style-quiz-page .answer-grid > label:nth-child(7):last-child {
-    grid-column: 6 / span 2;
-  }
-
   /* About quotation: two balanced lines beside the portrait. */
   .about-page .about-meet > div:first-child .about-quote {
     width: 100%;
