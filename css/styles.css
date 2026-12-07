@@ -5404,3 +5404,114 @@ footer {
     white-space: nowrap !important;
   }
 }
+
+/* DEFINITIVE EN | PT LANGUAGE SELECTOR */
+.language-switch {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+  margin-left: 4px;
+  padding-left: 18px;
+  border-left: 1px solid var(--line);
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: .66rem;
+  font-weight: 400;
+  letter-spacing: .12em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.language-switch a,
+.language-switch__current {
+  display: inline-flex;
+  min-width: 24px;
+  min-height: 32px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 2px;
+}
+
+.language-switch a {
+  color: var(--grey);
+  text-decoration: none;
+  opacity: 1;
+  transition: color 180ms ease;
+}
+
+.language-switch a:hover,
+.language-switch a:focus-visible {
+  color: var(--black);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+}
+
+.language-switch a:focus-visible {
+  outline: 1px solid var(--black);
+  outline-offset: 4px;
+}
+
+.language-switch__current {
+  position: relative;
+  color: var(--black);
+  font-weight: 500;
+}
+
+.language-switch__current::after {
+  content: "";
+  position: absolute;
+  right: 2px;
+  bottom: 1px;
+  left: 2px;
+  height: 1px;
+  background: currentColor;
+}
+
+.language-switch__divider {
+  color: var(--line);
+  font-size: .72rem;
+  font-weight: 300;
+  letter-spacing: 0;
+}
+
+/* Compact navigation used on tablets and narrower laptops. */
+@media (min-width: 761px) and (max-width: 1099px) {
+  #main-navigation .language-switch {
+    display: flex;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 10px;
+    margin: 16px 0 0;
+    padding: 16px 0 0;
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+}
+
+/* Mobile menu language row. */
+@media (max-width: 760px) {
+  #main-navigation .language-switch {
+    display: flex;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 10px;
+    margin: 14px 0 0;
+    padding: 18px 0 2px;
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+
+  #main-navigation .language-switch a,
+  #main-navigation .language-switch__current {
+    min-width: 32px;
+    min-height: 44px;
+    padding: 0 4px;
+    font-size: .76rem;
+  }
+
+  #main-navigation .language-switch__divider {
+    font-size: .8rem;
+  }
+}
