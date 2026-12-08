@@ -1,0 +1,26 @@
+{
+  "name": "not-normal-style",
+  "version": "1.0.0",
+  "description": "Production website for **Not Normal Style**, Personal Image Consulting by Camila Rades.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rrlanducci/not-normal-style.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rrlanducci/not-normal-style/issues"
+  },
+  "homepage": "https://github.com/rrlanducci/not-normal-style#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}

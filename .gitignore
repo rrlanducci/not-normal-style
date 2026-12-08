@@ -38,3 +38,17 @@ tools/*.py
 # Local Lighthouse performance reports
 lighthouse-*.json
 lighthouse-*.html
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Playwright generated output
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
