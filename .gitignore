@@ -32,3 +32,4 @@ tools/*.py
 .env.*
 !.env.example
 !tools/validate_build.py
+!tools/validate_hreflang.py

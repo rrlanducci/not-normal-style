@@ -48,6 +48,7 @@ REQUIRED_FILES = (
 VALIDATORS = (
     "tools/audit_bilingual_site.py",
     "tools/validate_links.py",
+    "tools/validate_hreflang.py",
 )
 
 DANGEROUS_TRACKED_NAMES = {
