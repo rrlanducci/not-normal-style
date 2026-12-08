@@ -26,3 +26,9 @@ tools/*.py
 # Keep maintained project tools
 !tools/audit_bilingual_site.py
 !tools/validate_links.py
+
+# Local environment and secret files
+.env
+.env.*
+!.env.example
+!tools/validate_build.py
