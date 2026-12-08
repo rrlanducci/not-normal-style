@@ -1,3 +1,134 @@
+const isPortuguese =
+  document.documentElement.lang.toLowerCase() === "pt-br";
+
+const copy = isPortuguese
+  ? {
+      submitFallback: "Enviar solicitação",
+      submitting: "Enviando...",
+      nameError: "Digite seu nome.",
+      emailError:
+        "Digite um endereço de e-mail válido, por exemplo nome@exemplo.com.",
+      confirmEmailError:
+        "Os endereços de e-mail devem ser iguais.",
+      languageError:
+        "Selecione seu idioma preferencial.",
+      interestError:
+        "Selecione pelo menos uma opção.",
+      messageError:
+        "Conte brevemente como podemos ajudar.",
+      privacyError:
+        "Confirme que você leu a Política de Privacidade.",
+      reviewError:
+        "Revise os campos destacados.",
+      sendingStatus:
+        "Enviando sua solicitação...",
+      submissionError:
+        "Ocorreu um problema ao enviar sua solicitação. Tente novamente ou entre em contato por e-mail.",
+      summaryTitle:
+        "Resultado da sua Descoberta de Estilo",
+      summaryIntro:
+        "O resultado do quiz foi incluído nesta solicitação para que Camila possa analisá-lo junto com sua mensagem.",
+      summaryLabels: {
+        style: "Direção principal",
+        influence: "Influência secundária",
+        service: "Próximo passo recomendado",
+        concern: "Principal dificuldade com o estilo"
+      },
+      retakeHref: "quiz-de-estilo.html",
+      retakeText: "Refazer a Descoberta de Estilo",
+      completedQuiz:
+        "Concluí o quiz Descoberta de Estilo.",
+      messageLabels: {
+        style: "Direção principal",
+        influence: "Influência secundária",
+        service: "Próximo passo recomendado",
+        concern: "Principal dificuldade com o estilo"
+      },
+      additionalHelp:
+        "Também gostaria de ajuda com: ",
+      concernLabels: {
+        comfort:
+          "O conforto é importante, mas os looks podem parecer incompletos.",
+        predictable:
+          "O guarda-roupa é confiável, mas parece previsível demais.",
+        outfits:
+          "É difícil transformar peças de qualidade em looks completos.",
+        coherence:
+          "O guarda-roupa tem muitas ideias, mas falta coerência.",
+        confidence:
+          "Quero mais confiança sem parecer exagerada.",
+        current:
+          "Detalhes delicados são interessantes, mas podem ser difíceis de deixar atuais.",
+        stronger:
+          "Quero looks mais fortes sem sentir que estou usando uma fantasia.",
+        unsure:
+          "A direção do estilo pessoal ainda não está clara."
+      }
+    }
+  : {
+      submitFallback: "Send enquiry",
+      submitting: "Sending...",
+      nameError: "Please enter your name.",
+      emailError:
+        "Please enter a valid email address, for example name@example.com.",
+      confirmEmailError:
+        "The email addresses must match.",
+      languageError:
+        "Please select your preferred language.",
+      interestError:
+        "Please select at least one option.",
+      messageError:
+        "Please tell us briefly what you would like help with.",
+      privacyError:
+        "Please confirm that you have read the Privacy Policy.",
+      reviewError:
+        "Please review the highlighted fields.",
+      sendingStatus:
+        "Sending your enquiry...",
+      submissionError:
+        "Something went wrong while sending your enquiry. Please try again or contact us by email.",
+      summaryTitle:
+        "Your Style Discovery result",
+      summaryIntro:
+        "Your quiz result has been carried into this enquiry so Camila can review it with your message.",
+      summaryLabels: {
+        style: "Leading direction",
+        influence: "Secondary influence",
+        service: "Recommended next step",
+        concern: "Main styling concern"
+      },
+      retakeHref: "style-quiz.html",
+      retakeText: "Retake Style Discovery",
+      completedQuiz:
+        "I completed the Style Discovery quiz.",
+      messageLabels: {
+        style: "Leading direction",
+        influence: "Secondary influence",
+        service: "Recommended next step",
+        concern: "Main styling concern"
+      },
+      additionalHelp:
+        "I would also like help with: ",
+      concernLabels: {
+        comfort:
+          "Comfort is important, but outfits can feel unfinished.",
+        predictable:
+          "The wardrobe feels dependable but too predictable.",
+        outfits:
+          "Quality pieces are difficult to turn into complete outfits.",
+        coherence:
+          "The wardrobe has ideas but lacks coherence.",
+        confidence:
+          "More confidence is wanted without feeling overdone.",
+        current:
+          "Delicate details are appealing but can be difficult to make current.",
+        stronger:
+          "Stronger outfits are wanted without feeling like a costume.",
+        unsure:
+          "The personal style direction is still unclear."
+      }
+    };
+
 const yearElement = document.querySelector("#current-year");
 const menuButton = document.querySelector(".menu-button");
 const navigation = document.querySelector("#main-navigation");
@@ -77,7 +208,7 @@ const consultationForm = document.querySelector("#consultation-form");
 if (consultationForm) {
   const status = document.querySelector("#form-status");
   const submitButton = consultationForm.querySelector(".form-submit");
-  const buttonText = submitButton?.textContent || "Send enquiry";
+  const buttonText = submitButton?.textContent || copy.submitFallback;
   const setError = (field, message) => {
     const error = document.querySelector(`#${field.id}-error`);
     field.setAttribute("aria-invalid", "true");
@@ -91,7 +222,7 @@ if (consultationForm) {
   const setSubmitting = (active) => {
     if (!submitButton) return;
     submitButton.disabled = active;
-    submitButton.textContent = active ? "Sending..." : buttonText;
+    submitButton.textContent = active ? copy.submitting : buttonText;
   };
 
   consultationForm.addEventListener("submit", async (event) => {
@@ -106,26 +237,26 @@ if (consultationForm) {
     const privacy = consultationForm.elements["privacy-acknowledgement"];
     const interests = consultationForm.querySelectorAll("input[name='interest']:checked");
 
-    if (!name.value.trim()) { setError(name, "Please enter your name."); firstInvalid ||= name; }
-    if (!email.value.trim() || !email.validity.valid) { setError(email, "Please enter a valid email address, for example name@example.com."); firstInvalid ||= email; }
-    if (!confirmEmail.value.trim() || confirmEmail.value.trim().toLowerCase() !== email.value.trim().toLowerCase()) { setError(confirmEmail, "The email addresses must match."); firstInvalid ||= confirmEmail; }
-    if (!language.value) { setError(language, "Please select your preferred language."); firstInvalid ||= language; }
+    if (!name.value.trim()) { setError(name, copy.nameError); firstInvalid ||= name; }
+    if (!email.value.trim() || !email.validity.valid) { setError(email, copy.emailError); firstInvalid ||= email; }
+    if (!confirmEmail.value.trim() || confirmEmail.value.trim().toLowerCase() !== email.value.trim().toLowerCase()) { setError(confirmEmail, copy.confirmEmailError); firstInvalid ||= confirmEmail; }
+    if (!language.value) { setError(language, copy.languageError); firstInvalid ||= language; }
     if (!interests.length) {
       const error = document.querySelector("#interest-error");
-      if (error) error.textContent = "Please select at least one option.";
+      if (error) error.textContent = copy.interestError;
       firstInvalid ||= consultationForm.querySelector("input[name='interest']");
     }
-    if (!message.value.trim()) { setError(message, "Please tell us briefly what you would like help with."); firstInvalid ||= message; }
-    if (!privacy.checked) { setError(privacy, "Please confirm that you have read the Privacy Policy."); firstInvalid ||= privacy; }
+    if (!message.value.trim()) { setError(message, copy.messageError); firstInvalid ||= message; }
+    if (!privacy.checked) { setError(privacy, copy.privacyError); firstInvalid ||= privacy; }
 
     if (firstInvalid) {
-      if (status) status.textContent = "Please review the highlighted fields.";
+      if (status) status.textContent = copy.reviewError;
       firstInvalid.focus();
       return;
     }
 
     setSubmitting(true);
-    if (status) status.textContent = "Sending your enquiry...";
+    if (status) status.textContent = copy.sendingStatus;
     try {
       const response = await fetch(consultationForm.action, {
         method: "POST",
@@ -137,7 +268,7 @@ if (consultationForm) {
       if (status) status.textContent = "";
       openModal();
     } catch (error) {
-      if (status) status.textContent = "Something went wrong while sending your enquiry. Please try again or contact us by email.";
+      if (status) status.textContent = copy.submissionError;
     } finally {
       setSubmitting(false);
     }
@@ -165,20 +296,11 @@ if (consultationForm) {
     service: safeText(service)
   };
 
-  const concernLabels = {
-    comfort: "Comfort is important, but outfits can feel unfinished.",
-    predictable: "The wardrobe feels dependable but too predictable.",
-    outfits: "Quality pieces are difficult to turn into complete outfits.",
-    coherence: "The wardrobe has ideas but lacks coherence.",
-    confidence: "More confidence is wanted without feeling overdone.",
-    current: "Delicate details are appealing but can be difficult to make current.",
-    stronger: "Stronger outfits are wanted without feeling like a costume.",
-    unsure: "The personal style direction is still unclear."
-  };
+  const concernLabels = copy.concernLabels;
 
   const title = document.createElement("h2");
   title.id = "style-discovery-summary-title";
-  title.textContent = "Your Style Discovery result";
+  title.textContent = copy.summaryTitle;
 
   const summary = document.createElement("section");
   summary.className = "style-discovery-summary";
@@ -186,7 +308,7 @@ if (consultationForm) {
   summary.appendChild(title);
 
   const intro = document.createElement("p");
-  intro.textContent = "Your quiz result has been carried into this enquiry so Camila can review it with your message.";
+  intro.textContent = copy.summaryIntro;
   summary.appendChild(intro);
 
   const list = document.createElement("dl");
@@ -198,16 +320,16 @@ if (consultationForm) {
     dd.textContent = value;
     list.append(dt, dd);
   };
-  addItem("Leading direction", result.style);
-  addItem("Secondary influence", result.influence);
-  addItem("Recommended next step", result.service);
-  addItem("Main styling concern", concernLabels[result.concern] || result.concern);
+  addItem(copy.summaryLabels.style, result.style);
+  addItem(copy.summaryLabels.influence, result.influence);
+  addItem(copy.summaryLabels.service, result.service);
+  addItem(copy.summaryLabels.concern, concernLabels[result.concern] || result.concern);
   summary.appendChild(list);
 
   const editLink = document.createElement("a");
-  editLink.href = "style-quiz.html";
+  editLink.href = copy.retakeHref;
   editLink.className = "style-discovery-summary__link";
-  editLink.textContent = "Retake Style Discovery";
+  editLink.textContent = copy.retakeText;
   summary.appendChild(editLink);
 
   form.insertBefore(summary, form.firstChild);
@@ -231,13 +353,13 @@ if (consultationForm) {
   const message = form.elements.message;
   if (message && !message.value.trim()) {
     const lines = [
-      "I completed the Style Discovery quiz.",
-      result.style ? `Leading direction: ${result.style}` : "",
-      result.influence ? `Secondary influence: ${result.influence}` : "",
-      result.service ? `Recommended next step: ${result.service}` : "",
-      result.concern ? `Main styling concern: ${concernLabels[result.concern] || result.concern}` : "",
+      copy.completedQuiz,
+      result.style ? `${copy.messageLabels.style}: ${result.style}` : "",
+      result.influence ? `${copy.messageLabels.influence}: ${result.influence}` : "",
+      result.service ? `${copy.messageLabels.service}: ${result.service}` : "",
+      result.concern ? `${copy.messageLabels.concern}: ${concernLabels[result.concern] || result.concern}` : "",
       "",
-      "I would also like help with: "
+      copy.additionalHelp
     ].filter((line, index, array) => line || (index > 0 && array[index - 1]));
     message.value = lines.join("\n");
   }
