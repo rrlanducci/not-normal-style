@@ -36,10 +36,9 @@ if (submenuButton && servicesSubmenu) {
 }
 document.addEventListener("keydown", (event) => {
   if (event.key !== "Escape") return;
-  const submenuOpen = servicesSubmenu?.classList.contains("is-open");
   closeSubmenu();
   closeMainMenu();
-  (submenuOpen ? submenuButton : menuButton)?.focus();
+  menuButton?.focus();
 });
 
 document.querySelectorAll(".service-item").forEach((item) => {
