@@ -21,6 +21,7 @@
   "homepage": "https://github.com/rrlanducci/not-normal-style#readme",
   "devDependencies": {
     "@playwright/test": "^1.65.2",
-    "@types/node": "^26.6.11"
+    "@types/node": "^26.6.11",
+    "lighthouse": "^13.7.0"
   }
 }

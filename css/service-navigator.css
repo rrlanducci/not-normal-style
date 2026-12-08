@@ -178,3 +178,13 @@
     text-align: center;
   }
 }
+
+/* Services accessibility contrast corrections */
+.services-page .services-section > .section-inner > .eyebrow {
+  color: #aaa89f;
+}
+
+.services-page .service-navigator__heading .eyebrow,
+.services-page .service-navigator__step-label {
+  color: #65645e;
+}
