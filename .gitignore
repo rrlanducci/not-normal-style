@@ -1,18 +1,27 @@
+# macOS
 .DS_Store
+
+# Local design sources
+local-assets/
+
+# Local and generated backups
 backup-before-*/
+repair-backup-*/
+backup_*/
+Backup */
+pt/_backup/
+pt/_backup_before_translation/
+
+# Temporary one-off Python scripts
 update-*.py
 create-*.py
 refine-*.py
 
-# Local design sources and helper scripts
-local-assets/
-*.py
+# Ignore root-level Python helpers by default
+/*.py
 
-repair-backup-*/
+# Ignore Python helpers inside tools by default
+tools/*.py
 
-backup_*/
-
-.DS_Store
-
-pt/_backup/
-pt/_backup_before_translation/
+# Keep maintained project tools
+!tools/audit_bilingual_site.py
