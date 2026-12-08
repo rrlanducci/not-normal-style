@@ -34,3 +34,7 @@ tools/*.py
 !tools/validate_build.py
 !tools/validate_hreflang.py
 !tools/audit_accessibility.py
+
+# Local Lighthouse performance reports
+lighthouse-*.json
+lighthouse-*.html

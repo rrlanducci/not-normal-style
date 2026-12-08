@@ -4,7 +4,7 @@
   --black: #11110f;
   --white: #f5f3ed;
   --paper: #ebe8df;
-  --grey: #77766f;
+  --grey: #66655e;
   --line: #d4d0c5;
   --content-width: 1200px;
 }
@@ -39,7 +39,7 @@ h3 { margin: 14px 0; font-family: "Playfair Display", Georgia, serif; font-size:
 .section-dark { width: 100%; color: var(--white); background: var(--black); }
 .section-inner { width: min(100% - 48px, var(--content-width)); margin: 0 auto; padding: 120px 0; }
 .section-dark .eyebrow { color: #aaa89f; }
-.process-grid span { color: #8f8d85; font-size: .7rem; letter-spacing: .15em; }
+.process-grid span { color: #66655e; font-size: .7rem; letter-spacing: .15em; }
 
 .process-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 72px; border-top: 1px solid var(--line); }
 .process-grid article { padding-top: 32px; }
