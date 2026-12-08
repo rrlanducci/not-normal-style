@@ -49,6 +49,7 @@ VALIDATORS = (
     "tools/audit_bilingual_site.py",
     "tools/validate_links.py",
     "tools/validate_hreflang.py",
+    "tools/audit_accessibility.py",
 )
 
 DANGEROUS_TRACKED_NAMES = {

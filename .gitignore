@@ -33,3 +33,4 @@ tools/*.py
 !.env.example
 !tools/validate_build.py
 !tools/validate_hreflang.py
+!tools/audit_accessibility.py
